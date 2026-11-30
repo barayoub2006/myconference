@@ -37,7 +37,7 @@ $organizers = [
         'photo' => ''
     ],
     [
-        'name' => 'Amir Amirech',
+        'name' => 'Amir Amireche',
         'role' => 'Organizing Committee · Ing 3 Security',
         'institution' => 'University of Constantine 2',
         'photo' => ''
