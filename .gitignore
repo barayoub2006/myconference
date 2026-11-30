@@ -1,0 +1,6 @@
+debug.log
+New Text Document.txt
+uploads/*
+!uploads/.gitkeep
+# Add your config/DB credentials file here if it holds passwords/API keys, e.g.:
+# includes/config.php
