@@ -43,7 +43,7 @@ $organizers = [
         'photo' => ''
     ],
     [
-        'name' => 'Mouatez Kouider',
+        'name' => 'Mouatez Kouider Imad Eddine',
         'role' => 'Organizing Committee · Ing 3 Security',
         'institution' => 'University of Constantine 2',
         'photo' => ''
