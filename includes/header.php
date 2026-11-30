@@ -1,128 +1,46 @@
 <?php
-
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+if (!isset($pageTitle)) {
+    $pageTitle = 'AI Security Conference 2027';
 }
-
-$current_page = basename($_SERVER['PHP_SELF']);
-
-$page_title = $page_title ?? 'AI Security Conference';
-
-function isActivePage(string $page): string
-{
-    global $current_page;
-
-    return $current_page === $page ? 'active' : '';
-}
-
+$currentPage = basename($_SERVER['PHP_SELF'] ?? 'index.php');
 ?>
-
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
-
+<html lang="en">
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="AI Security Conference - Secure, Trusted and Responsible Artificial Intelligence">
-
-    <meta name="theme-color" content="#f7f8f5">
-
-    <title><?= htmlspecialchars($page_title) ?></title>
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
-          rel="stylesheet">
-
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="assets/css/main.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?></title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </head>
-
-
 <body>
+  <header class="site-header">
+    <div class="page-wrap header-inner">
+      <a href="index.php" class="brand-box">
+        <span class="brand-mark">AI</span>
+        <span class="brand-title">AI SECURITY CONFERENCE</span>
+      </a>
 
-<header class="site-header">
+      <button type="button" id="navToggle" class="menu-toggle" aria-expanded="false">
+        Menu
+      </button>
 
-    <nav class="navbar">
+      <nav aria-label="Primary Navigation">
+        <ul id="navMenu" class="nav-menu">
+          <li><a href="index.php" class="nav-link <?php echo $currentPage === 'index.php' ? 'is-active' : ''; ?>">Home</a></li>
+          <li><a href="program.php" class="nav-link <?php echo $currentPage === 'program.php' ? 'is-active' : ''; ?>">Program</a></li>
+          <li><a href="speakers.php" class="nav-link <?php echo $currentPage === 'speakers.php' ? 'is-active' : ''; ?>">Speakers</a></li>
+          <li><a href="venue.php" class="nav-link <?php echo $currentPage === 'venue.php' ? 'is-active' : ''; ?>">Venue</a></li>
+          <li><a href="faq.php" class="nav-link <?php echo $currentPage === 'faq.php' ? 'is-active' : ''; ?>">FAQ</a></li>
+          <li><a href="gallery.php" class="nav-link <?php echo $currentPage === 'gallery.php' ? 'is-active' : ''; ?>">Gallery</a></li>
+          <li><a href="contact.php" class="nav-link <?php echo $currentPage === 'contact.php' ? 'is-active' : ''; ?>">Contact</a></li>
+        </ul>
+      </nav>
 
-        <!-- BRAND -->
-
-        <a href="index.php" class="brand">
-
-            <span class="brand-icon">
-                <span class="brand-inner">AI</span>
-            </span>
-
-            <span class="brand-name">
-                AI Security
-                <span>Conference</span>
-            </span>
-
-        </a>
-
-
-        <!-- DESKTOP NAV -->
-
-        <div class="nav-menu">
-
-            <a href="index.php"    class="nav-link <?= isActivePage('index.php') ?>">Home</a>
-            <a href="program.php"  class="nav-link <?= isActivePage('program.php') ?>">Program</a>
-            <a href="speakers.php" class="nav-link <?= isActivePage('speakers.php') ?>">Speakers</a>
-            <a href="venue.php"    class="nav-link <?= isActivePage('venue.php') ?>">Venue</a>
-            <a href="faq.php"      class="nav-link <?= isActivePage('faq.php') ?>">FAQ</a>
-            <a href="gallery.php"  class="nav-link <?= isActivePage('gallery.php') ?>">Gallery</a>
-            <a href="contact.php"  class="nav-link <?= isActivePage('contact.php') ?>">Contact</a>
-
-        </div>
-
-
-        <!-- ACTIONS -->
-
-        <div class="nav-actions">
-
-            <button type="button" class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">
-                <span id="themeIcon">☾</span>
-            </button>
-
-            <a href="register.php" class="nav-register">
-                Register Now
-                <span class="arrow">→</span>
-            </a>
-
-            <button type="button" class="mobile-btn" id="mobileBtn"
-                    aria-label="Open menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-        </div>
-
-    </nav>
-
-
-    <!-- MOBILE MENU -->
-
-    <div class="mobile-menu" id="mobileMenu">
-
-        <a href="index.php"    class="<?= isActivePage('index.php') ?>">Home</a>
-        <a href="program.php"  class="<?= isActivePage('program.php') ?>">Program</a>
-        <a href="speakers.php" class="<?= isActivePage('speakers.php') ?>">Speakers</a>
-        <a href="venue.php"    class="<?= isActivePage('venue.php') ?>">Venue</a>
-        <a href="faq.php"      class="<?= isActivePage('faq.php') ?>">FAQ</a>
-        <a href="gallery.php"  class="<?= isActivePage('gallery.php') ?>">Gallery</a>
-        <a href="contact.php"  class="<?= isActivePage('contact.php') ?>">Contact</a>
-
-        <a href="register.php" class="mobile-register">Register Now →</a>
-
+      <div class="header-actions">
+        <a href="register.php" class="btn-primary">Register Now</a>
+      </div>
     </div>
-
-</header>
-
-<main>
+  </header>
+  

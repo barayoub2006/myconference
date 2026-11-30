@@ -1,153 +1,46 @@
-</main>
-
 <footer class="site-footer">
-
-    <div class="footer-wrap">
-
-        <!-- BRAND -->
-
-        <div class="footer-brand">
-
-            <a href="index.php" class="brand footer-logo">
-
-                <span class="brand-icon">
-                    <span class="brand-inner">AI</span>
-                </span>
-
-                <span class="brand-name">
-                    AI Security
-                    <span>Conference</span>
-                </span>
-
-            </a>
-
-            <p class="footer-desc">
-                A scientific and technology conference focused on
-                secure, trustworthy and responsible artificial
-                intelligence.
-            </p>
-
-            <div class="social-list">
-
-                <a href="#" class="social-link" aria-label="LinkedIn">in</a>
-                <a href="#" class="social-link" aria-label="Facebook">f</a>
-                <a href="#" class="social-link" aria-label="Instagram">◎</a>
-                <a href="mailto:info@aisecurityconference.com"
-                   class="social-link" aria-label="Email">@</a>
-
-            </div>
-
+    <div class="page-wrap">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading">AI Security Conference</h3>
+          <p class="footer-text">
+            Securing intelligent systems for a safer digital future. Connecting students, researchers, and security practitioners in Constantine.
+          </p>
+          <div class="footer-actions">
+            <a href="register.php" class="btn-primary">Register Now</a>
+            
+          </div>
         </div>
 
-
-        <!-- EXPLORE -->
-
-        <div class="footer-col">
-
-            <h3>Explore</h3>
-
-            <a href="index.php">Home</a>
-            <a href="program.php">Program</a>
-            <a href="speakers.php">Speakers</a>
-            <a href="gallery.php">Gallery</a>
-
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.php">Home</a></li>
+            <li><a href="program.php">Program</a></li>
+            <li><a href="speakers.php">Speakers</a></li>
+            <li><a href="venue.php">Venue</a></li>
+            <li><a href="faq.php">FAQ</a></li>
+            <li><a href="gallery.php">Gallery</a></li>
+            <li><a href="contact.php">Contact</a></li>
+          </ul>
         </div>
 
-
-        <!-- CONFERENCE -->
-
-        <div class="footer-col">
-
-            <h3>Conference</h3>
-
-            <a href="venue.php">Venue</a>
-            <a href="faq.php">FAQ</a>
-            <a href="contact.php">Contact</a>
-            <a href="register.php">Registration</a>
-
+        <div>
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://x.com" target="_blank" rel="noopener">X (Twitter)</a></li>
+          </ul>
         </div>
+      </div>
 
-
-        <!-- CONTACT -->
-
-        <div class="footer-col footer-contact">
-
-            <h3>Get in touch</h3>
-
-            <div class="contact-row">
-
-                <span class="contact-icon">@</span>
-
-                <div>
-                    <small>Email</small>
-                    <a href="mailto:info@aisecurityconference.com">
-                        info@aisecurityconference.com
-                    </a>
-                </div>
-
-            </div>
-
-            <div class="contact-row">
-
-                <span class="contact-icon">◉</span>
-
-                <div>
-                    <small>Location</small>
-                    <span>Constantine, Algeria</span>
-                </div>
-
-            </div>
-
-            <div class="contact-row">
-
-                <span class="contact-icon">◷</span>
-
-                <div>
-                    <small>Event</small>
-                    <span>AI Security Conference</span>
-                </div>
-
-            </div>
-
-        </div>
-
+      <div class="footer-bottom">
+        <span>&copy; <?php echo date('Y'); ?> AI Security Conference. All rights reserved.</span>
+        <span>Constantine, Algeria · 17–21 January 2027</span>
+      </div>
     </div>
-
-
-    <!-- BOTTOM -->
-
-    <div class="footer-bottom">
-
-        <div class="footer-inner">
-
-            <p>
-                © <?= date('Y') ?>
-                AI Security Conference.
-                All rights reserved.
-            </p>
-
-            <div class="footer-legal">
-
-                <a href="#">Privacy</a>
-                <span>•</span>
-                <a href="#">Terms</a>
-                <span>•</span>
-                <span>Built by AYOUB</span>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</footer>
-
-<button type="button" id="backTop" class="back-top" aria-label="Back to top">
-    ↑
-</button>
-
-<!-- Central JavaScript -->
-<script src="assets/js/portal.js" defer></script>
-
+  </footer>
 </body>
 </html>
+
