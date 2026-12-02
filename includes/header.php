@@ -39,7 +39,8 @@ $currentPage = basename($_SERVER['PHP_SELF'] ?? 'index.php');
       </nav>
 
       <div class="header-actions">
-        <a href="register.php" class="btn-primary">Register Now</a>
+        <a href="admin/login.php" class="btn-secondary btn-header">Admin Login</a>
+        <a href="register.php" class="btn-primary btn-header">Register Now</a>
       </div>
     </div>
   </header>
