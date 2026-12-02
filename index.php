@@ -91,35 +91,27 @@ require_once __DIR__ . '/includes/header.php';
 
 <main>
   <section class="hero-section">
-    <div class="page-wrap hero-grid">
-      <div>
-        <span class="hero-badge"><?php echo htmlspecialchars($confInfo['theme'], ENT_QUOTES, 'UTF-8'); ?></span>
-        <h1 class="hero-heading"><?php echo htmlspecialchars($confInfo['title'], ENT_QUOTES, 'UTF-8'); ?></h1>
-        <p class="hero-text"><?php echo htmlspecialchars($confInfo['description'], ENT_QUOTES, 'UTF-8'); ?></p>
-        <div class="hero-buttons">
-          <a href="register.php" class="btn-primary">Register Now</a>
-          <a href="program.php" class="btn-secondary">Explore Program</a>
-        </div>
+    <div class="page-wrap hero-stack">
+      <span class="hero-badge"><?php echo htmlspecialchars($confInfo['theme'], ENT_QUOTES, 'UTF-8'); ?></span>
+      <h1 class="hero-heading"><?php echo htmlspecialchars($confInfo['title'], ENT_QUOTES, 'UTF-8'); ?></h1>
+      <p class="hero-text"><?php echo htmlspecialchars($confInfo['description'], ENT_QUOTES, 'UTF-8'); ?></p>
+
+      <div class="hero-buttons">
+        <a href="register.php" class="btn-primary">Register Now &rarr;</a>
+        <a href="program.php" class="btn-secondary">Explore Program</a>
       </div>
 
-      <aside class="hero-panel">
-        <div class="meta-list">
-          <div class="meta-item">
-            <span class="meta-label">Dates</span>
-            <span class="meta-value"><?php echo htmlspecialchars($confInfo['dates'], ENT_QUOTES, 'UTF-8'); ?></span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">Venue</span>
-            <span class="meta-value"><?php echo htmlspecialchars($confInfo['venue_name'], ENT_QUOTES, 'UTF-8'); ?></span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">Location</span>
-            <span class="meta-value"><?php echo htmlspecialchars($confInfo['location'], ENT_QUOTES, 'UTF-8'); ?></span>
-          </div>
-        </div>
+      <div class="hero-meta-line">
+        <span><?php echo htmlspecialchars($confInfo['dates'], ENT_QUOTES, 'UTF-8'); ?></span>
+        <span class="hero-meta-sep">|</span>
+        <span><?php echo htmlspecialchars($confInfo['venue_name'], ENT_QUOTES, 'UTF-8'); ?></span>
+        <span class="hero-meta-sep">|</span>
+        <span><?php echo htmlspecialchars($confInfo['location'], ENT_QUOTES, 'UTF-8'); ?></span>
+      </div>
 
+      <div class="hero-timer-bar">
         <div id="eventTimer" class="countdown-box" data-target="<?php echo htmlspecialchars($confInfo['event_start'], ENT_QUOTES, 'UTF-8'); ?>">
-          <div class="countdown-title">Starts In</div>
+          <span class="countdown-title">Starts In</span>
           <div class="countdown-grid">
             <div class="time-cell">
               <span id="daysCount" class="time-num">00</span>
@@ -139,7 +131,12 @@ require_once __DIR__ . '/includes/header.php';
             </div>
           </div>
         </div>
-      </aside>
+
+        <div class="hero-seats-box">
+          <div class="hero-seats-num">50 <span>/ 100</span></div>
+          <div class="hero-seats-label">Seats Remaining</div>
+        </div>
+      </div>
     </div>
   </section>
 
