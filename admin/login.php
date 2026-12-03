@@ -36,7 +36,7 @@
                 <p class="subtitle">
                     Access your organizer dashboard.
                 </p>
-                <form action="#" method="POST">
+                <form action="#" method="POST" id="login-form">
 
                     <div class="form-group">
                         <label for="email">EMAIL</label>
@@ -61,6 +61,7 @@
                         </a>
                     </div>
 
+                    <p id="message"></p>
 
                 </form>
             </div>
@@ -68,7 +69,7 @@
         </div>
 
     </div>
-
+    <script src="../assets/js/login.js"></script>
 </body>
 
 </html>
